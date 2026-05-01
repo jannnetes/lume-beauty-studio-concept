@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUME — Beauty Studio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero fade-in">
+  <div class="overlay">
+    <h1>LUME</h1>
+    <p>Concept beauty studio website</p>
+    <img src="assets/hero-decor.jpg" alt="Decoration" class="hero-img">
+  </div>
+</header>
+
+<section class="about fade-in">
+  <h2>About the project</h2>
+  <p>
+    This is a concept landing page created for a beauty brand.
+    The project demonstrates visual identity, layout and booking logic.
+  </p>
+  <div class="about-gallery">
+    <img src="assets/about1.jpg" alt="About 1" class="fade-in">
+    <img src="assets/about2.jpg" alt="About 2" class="fade-in">
+    <img src="assets/about3.jpg" alt="About 3" class="fade-in">
+  </div>
+</section>
+
+<section class="calendar fade-in">
+  <h2>Available Time</h2>
+  <p class="hint">Click a slot to select it for booking</p>
+  <div class="calendar-grid" id="calendar-slots">
+    <!-- Слоты будут загружаться через JS -->
+  </div>
+</section>
+
+<section class="booking fade-in">
+  <h2>Book an Appointment</h2>
+
+  <div class="google-btn">
+   
+    
+  </div>
+
+  <!-- Локальная форма Sign in with Google  <button class="google-btn">
+   
+    
+  </button><img src="assets/google-logo.png" alt="Google" style="width:20px; vertical-align:middle;">-->
+  <form id="booking-form">
+    <input type="text" placeholder="Your name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="Selected time" id="selected-time" readonly required>
+    <button type="submit">Book Appointment</button>
+  </form>
+</section>
+
+<footer class="fade-in">
+  <p>Concept project • Portfolio work</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
